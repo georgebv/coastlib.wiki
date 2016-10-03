@@ -4,7 +4,7 @@ This module allows you to create and object of class **linear wave**, perform op
 # Creating linear wave class object
 The following example shows how to create a wave with **T=8 sec**, **H=5m**, **angle=45deg**, and **depth=20**:
 
-`from linear_wave_theory import LinearWave as lw`
+`from coastlib.models.linear_wave_theory import LinearWave as lw`
 
 `wave = lw(8, 5, 45, 20)`
 
