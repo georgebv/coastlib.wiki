@@ -48,3 +48,8 @@ dynamic pressure *pd* (Pa),
 * vertical particle acceleration `wave.va`
 * vertical particle velocity `wave.v`
 * wave profile (free surface elevation) `wave.S`
+
+## Export to pandas dataframe
+Returns a pandas dataframe with the wave data summary.
+
+`wave.as_dataframe()`
